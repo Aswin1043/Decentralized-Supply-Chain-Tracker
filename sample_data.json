@@ -1,0 +1,6 @@
+[
+    {"sender": "Farmer", "recipient": "Warehouse", "product": "Apples", "quantity": 100},
+    {"sender": "Warehouse", "recipient": "Retailer", "product": "Apples", "quantity": 80},
+    {"sender": "Retailer", "recipient": "Customer", "product": "Apples", "quantity": 5},
+    {"sender": "Farmer", "recipient": "Warehouse", "product": "Oranges", "quantity": 50}
+]
